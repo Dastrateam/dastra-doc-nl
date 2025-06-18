@@ -19,7 +19,7 @@
   * [Risicobeoordeling](rappels-utiles/la-gestion-des-risques/evaluation-dun-risque.md)
   * [Risico's verwerker](rappels-utiles/la-gestion-des-risques/risques-sous-traitants.md)
 
-## 👨💻 Aan de slag <a href="#commencer" id="commencer"></a>
+## 👨‍💻 Aan de slag <a href="#commencer" id="commencer"></a>
 
 * [Opzetten](commencer/commencer/README.md)
   * [Werkruimte aanmaken en instellen](commencer/commencer/espace-de-travail.md)
@@ -42,7 +42,7 @@
   * [Online hulp](commencer/le-support/laide-en-ligne.md)
   * [Dien een ondersteuningsverzoek in](commencer/le-support/faire-une-demande-de-support.md)
 
-## ⚙ Functies <a href="#features" id="features"></a>
+## ⚙️ Functies <a href="#features" id="features"></a>
 
 * [Dashboard](features/le-tableau-de-bord.md)
 * [Algemeen](features/generalites/README.md)
@@ -60,7 +60,7 @@
   * [Je register instellen](features/editer-le-registre/gerer-votre-registre.md)
   * [Het register exporteren/importeren](features/editer-le-registre/exporter-importer-le-registre.md)
   * [Een verwerkingsmodel gebruiken](features/editer-le-registre/utiliser-un-modele-de-traitement.md)
-  * [Een behandeling declareren ](features/editer-le-registre/gerer-votre-traitement.md)
+  * [Een behandeling declareren](features/editer-le-registre/gerer-votre-traitement.md)
   * [Een verwerking voltooien](features/editer-le-registre/remplir-le-questionnaire/README.md)
     * [Algemeen](features/editer-le-registre/remplir-le-questionnaire/generalites.md)
     * [Stakeholders](features/editer-le-registre/remplir-le-questionnaire/acteurs.md)
@@ -68,7 +68,6 @@
     * [Gegevens en retentie](features/editer-le-registre/remplir-le-questionnaire/categorie-de-donnees.md)
     * [Activa](features/editer-le-registre/remplir-le-questionnaire/applications.md)
     * [Betrokken personen](features/editer-le-registre/remplir-le-questionnaire/personnes-concernees.md)
-    [Rechten van betrokkenen](features/editer-le-registre/remplir-le-questionnaire/droits-des-personnes.md)
     * [Ontvangers](features/editer-le-registre/remplir-le-questionnaire/destinataires/README.md)
       * [Doorgifte van gegevens buiten de EU](features/editer-le-registre/remplir-le-questionnaire/destinataires/transferts-de-donnees-hors-ue.md)
     * [Beveiligingsmaatregelen](features/editer-le-registre/remplir-le-questionnaire/mesures-de-securite.md)
@@ -173,7 +172,7 @@
 * [API referenties](https://api.dastra.eu/swagger)
 * [Integraties via Zapier](api-references/integrations-via-zapier.md)
 
-## 🛡 Beveiliging <a href="#security" id="security"></a>
+## 🛡️ Beveiliging <a href="#security" id="security"></a>
 
 * [Beveiliging bij Dastra](security/general.md)
 * [Sterke authenticatie](security/mfa.md)
