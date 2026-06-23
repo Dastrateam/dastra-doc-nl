@@ -32,10 +32,4 @@ Zie voor meer informatie ons [manifest](https://www.dastra.eu/en/mission).
 
 Begin nu met het ontdekken van Dastra, eerst met de functies en de setup, daarna de tutorial :
 
-{% hint style="info" %}
-Dastra kan gratis en zonder creditcard voor 1 maand worden getest door te registreren op link: [https://app.dastra.eu/signup](https://app.dastra.eu/signup)\
-\
-Aarzel niet om je aan te melden, het is direct en er is geen verplichting!
-{% endhint %}
-
 ## Verder gaan
