@@ -1,4 +1,4 @@
-# Hoe de widget werkt
+# Werking van de widget
 
 ## Algemene werking :
 
@@ -14,7 +14,7 @@ De Dastra-widget maakt het mogelijk om de eerste twee stappen gedeeltelijk autom
 
 De javascript SDK van de widget moet worden aangeroepen op alle pagina's van de site die cookies gebruiken.
 
-![Globaal bewerkingsdiagram cookie-toestemming widget](../../../.gitbook/assets/cookie-toestemming.png)
+![Globaal bewerkingsdiagram cookie-toestemming widget](https://github.com/Dastrateam/dastra-doc-nl/blob/main/.gitbook/assets/cookie-toestemming.png)
 
 ### 1. Bezoek aan de site van de klant
 
@@ -30,11 +30,11 @@ Als de klant zijn domein niet correct heeft ingevoerd in de widget editor, zal d
 
 ### 4. Toestemming vragen aan de gebruiker
 
-Als de "euconsent" cookie (je kunt de naam van de cookie kiezen als je dat wilt) ontbreekt, wordt het toestemmingsvenster weergegeven. Om te testen of de widget correct wordt weergegeven, kun je deze cookie uit je browser verwijderen &#x20;
+Als de "consent-eu" cookie (je kunt de naam van de cookie kiezen als je dat wilt) ontbreekt, wordt het toestemmingsvenster weergegeven. Om te testen of de widget correct wordt weergegeven, kun je deze cookie uit je browser verwijderen
 
 ### 5. Verzamelen van toestemming
 
-Toestemmingen worden automatisch verzameld door de Dastra API via een POST-verzoek in json.&#x20;
+Toestemmingen worden automatisch verzameld door de Dastra API via een POST-verzoek in json.
 
 Hoewel toestemming wordt uitgedrukt per doel in de widget-interface, wordt het opgeslagen per service.
 
@@ -79,7 +79,7 @@ Hier is hoe het bewijs van toestemming eruit ziet zoals het is opgeslagen in onz
 }
 ```
 
-&#x20;Als tegenprestatie stuurt de api een string met de naam "consentId" terug, die vervolgens maximaal 180 dagen in de browser wordt opgeslagen in de localStorage. Deze string is de unieke identifier van het toestemmingsbewijs. In geval van een geschil moet deze identifier worden opgezocht in de browser van de klant.
+Als tegenprestatie stuurt de api een string met de naam "consentId" terug, die vervolgens maximaal 180 dagen in de browser wordt opgeslagen in de localStorage. Deze string is de unieke identifier van het toestemmingsbewijs. In geval van een geschil moet deze identifier worden opgezocht in de browser van de klant.
 
 ### 6. Uitvoering van de toestemming
 
@@ -91,10 +91,8 @@ Voor deze fase nodigen we u uit om de gids over het blokkeren van cookies te raa
 [blocage-des-cookies](blocage-des-cookies/)
 {% endcontent-ref %}
 
-
-
 {% hint style="info" %}
-Met uitzondering van strikt noodzakelijke cookies moeten alle trackingdiensten van derden standaard worden geblokkeerd &#x20;
+Met uitzondering van strikt noodzakelijke cookies moeten alle trackingdiensten van derden standaard worden geblokkeerd
 {% endhint %}
 
 Gefeliciteerd, je bent klaar om te beginnen met de technische integratie van de widget:
@@ -102,4 +100,3 @@ Gefeliciteerd, je bent klaar om te beginnen met de technische integratie van de 
 {% content-ref url="integration-dans-les-cms/" %}
 [integration-dans-les-cms](integration-dans-les-cms/)
 {% endcontent-ref %}
-
