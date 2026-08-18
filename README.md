@@ -1,35 +1,85 @@
 ---
-description: Ontdek wat Dastra is.
+description: Welkom in de Dastra-documentatie.
 ---
 
 # Inleiding tot Dastra
 
-**Dastra** is een gegevensbeschermingsoplossing waarmee gegevensbeschermingsteams alle privacy-gebruiksgevallen kunnen aansturen en beheren, van het beheren van de registratie van verwerkingsactiviteiten tot het implementeren van een cookie-widget op hun websites.
+**Dastra** is een platform voor compliancebeheer en data- & AI-governance. Het stelt DPO-, juridische, technische en zakelijke teams in staat om alle AVG- en AI Act-verplichtingen te beheren in een collaboratieve, begeleide omgeving.
 
-Wij streven ernaar om gegevensbeschermingsteams te helpen bij het **vergroten van het bewustzijn** in hun bedrijf en **verbeteren van de privacy-ervaring** met een gestroomlijnde oplossing die één antwoord biedt op de verschillende privacy-behoeften van organisaties, door middel van:
+> Meer informatie over onze aanpak vindt u in ons [manifest](https://www.dastra.eu/en/mission).
 
-* Een snelle, intuïtieve en gebruiksvriendelijke **interface**;
-* vruchtbare **samenwerking** tussen de verschillende spelers die betrokken zijn bij privacy.
-* **Tijdsbesparingen** in het dagelijkse compliancebeheer
-* Nieuwe **diensten** en **functionaliteiten** voor naleving en beheer
-* Een **begeleide** pedagogische aanpak waardoor niet-experts stap voor stap verantwoordelijkheid kunnen nemen.
+{% content-ref url="commencer/aan-de-slag-in-5-minuten.md" %}
+[🚀 Aan de slag in 5 minuten — maak nu uw eerste verwerking aan](commencer/aan-de-slag-in-5-minuten.md)
+{% endcontent-ref %}
 
-Bij Dastra geloven we dat gegevensbescherming niet alleen een juridische kwestie is, maar ook **een kwestie van code, expertise, projectmanagement en operaties**
+***
 
-Zie voor meer informatie ons [manifest](https://www.dastra.eu/en/mission).
+### 🚀 Aan de slag
 
-## Met Dastra kunt u:
+{% content-ref url="commencer/commencer/README.md" %}
+[Opzetten](commencer/commencer/README.md)
+{% endcontent-ref %}
 
-* **Uw persoonlijke gegevens** in kaart brengen door uw Verwerkingsdossier aan te maken en te onderhouden met behulp van een flexibele en intuïtieve interface, repositories, bibliotheken en een vragenlijst, en **uw Verwerkingsdossier aanmaken, delen** en **exporteren**.
-* Identificeer uw risico's en voer **audits** uit om prioriteiten te beoordelen.
-* Stel een actieplan op, wijs taken **toe** en **werk samen met uw netwerk,** om uw gegevens echt te beschermen.
-* **Implementeer interne processen** zoals het instellen van het beheer van uitoefening van rechten, het beheren van cookietoestemmingen of het bijhouden van een register van datalekken:
-* **Centraliseer de documentatie** waardoor aan de privacy kan worden voldaan.
+{% content-ref url="commencer/tutoriel/README.md" %}
+[Stap-voor-stap handleiding](commencer/tutoriel/README.md)
+{% endcontent-ref %}
 
-<figure><img src=".gitbook/assets/image (7).png" alt=""><figcaption><p>Vvoorbeeld van een verwerkingsregister</p></figcaption></figure>
+{% content-ref url="commencer/le-support/README.md" %}
+[Ondersteuning](commencer/le-support/README.md)
+{% endcontent-ref %}
 
-## Hoe kom ik meer te weten over Dastra?
+***
 
-Begin nu met het ontdekken van Dastra, eerst met de functies en de setup, daarna de tutorial :
+### ⚙️ Functies
 
-## Verder gaan
+{% content-ref url="features/editer-le-registre/README.md" %}
+[Register van verwerkingen (AVG)](features/editer-le-registre/README.md)
+{% endcontent-ref %}
+
+{% content-ref url="features/la-gestion-des-risques/README.md" %}
+[Risicobeheer en audits](features/la-gestion-des-risques/README.md)
+{% endcontent-ref %}
+
+{% content-ref url="features/gerer-les-exercices-des-droits/README.md" %}
+[Rechten van betrokkenen (DSR)](features/gerer-les-exercices-des-droits/README.md)
+{% endcontent-ref %}
+
+{% content-ref url="features/documenter-les-violations-de-donnees/README.md" %}
+[Gegevensinbreuken](features/documenter-les-violations-de-donnees/README.md)
+{% endcontent-ref %}
+
+{% content-ref url="features/gerer-le-consentement-aux-cookies/README.md" %}
+[Cookietoestemming](features/gerer-le-consentement-aux-cookies/README.md)
+{% endcontent-ref %}
+
+{% content-ref url="features/planifier/README.md" %}
+[Planning en taken](features/planifier/README.md)
+{% endcontent-ref %}
+
+{% content-ref url="features/settings/README.md" %}
+[Geavanceerde configuratie (SSO, SCIM, API…)](features/settings/README.md)
+{% endcontent-ref %}
+
+***
+
+### 📄 API & Integraties
+
+{% content-ref url="api-references/integrations-via-zapier.md" %}
+[Integraties via Zapier](api-references/integrations-via-zapier.md)
+{% endcontent-ref %}
+
+***
+
+### 🛡️ Beveiliging
+
+{% content-ref url="security/general.md" %}
+[Beveiliging bij Dastra](security/general.md)
+{% endcontent-ref %}
+
+***
+
+{% hint style="info" %}
+💡 **Gratis proefperiode**\
+Dastra kan 30 dagen gratis worden getest, zonder creditcard:\
+👉 [https://app.dastra.eu/signup](https://app.dastra.eu/signup)
+{% endhint %}
