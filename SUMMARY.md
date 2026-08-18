@@ -21,6 +21,7 @@
 
 ## 👨‍💻 Aan de slag <a href="#commencer" id="commencer"></a>
 
+* [🚀 Aan de slag in 5 minuten](commencer/aan-de-slag-in-5-minuten.md)
 * [Opzetten](commencer/commencer/README.md)
   * [Werkruimte aanmaken en instellen](commencer/commencer/espace-de-travail.md)
   * [Organisatorische eenheden aanmaken en instellen](commencer/commencer/creer-et-parametrer-des-entites-et-departements.md)

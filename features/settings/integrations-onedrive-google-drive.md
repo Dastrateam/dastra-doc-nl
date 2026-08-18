@@ -1,55 +1,82 @@
 ---
-description: Dastra integreert naadloos met uw favoriete cloudbestandsprovider
+description: >-
+  Deze pagina legt uit hoe u Dastra verbindt met OneDrive of Google Drive om uw
+  cloudopslag te gebruiken als het belangrijkste documentbeheersysteem van de werkruimte.
 ---
 
-# integratie met OneDrive/Google Drive
+# OneDrive / Google Drive-integraties
 
-### Waarom
+## Waarom aangepaste cloudopslag gebruiken?
 
-Hoewel zeer veilig en praktisch in de meeste scenario's, kan het opslaan van bestanden in de Dastra-applicatie overlappen met andere EDM's of cloud file managers. Om dit probleem op te lossen integreert Dastra met de belangrijkste cloudbestandsproviders.
+Standaard maakt het [documentbeheersysteem van Dastra](../gestion-de-documents-ged/) gebruik van Azure Blob Storage: bestanden worden versleuteld, gescand op virussen en redundant opgeslagen op een tweede server. Zie de [beveiligingsdocumentatie](../../security/general.md) voor meer informatie.
 
-![](<../../.gitbook/assets/image (252) (1).png>)
+In sommige organisaties overlapt deze opslag met een bestaand cloudbestandssysteem (SharePoint/OneDrive, Google Drive). Dastra integreert native met beide providers om deze duplicatie te vermijden.
 
-### Configuratie
+<figure><img src="../../.gitbook/assets/settings-files-attachment-panel.png" alt="Bestandsbronkiezer in het Dastra-documentbeheersysteem"><figcaption><p>Bestanden kunnen worden opgeslagen in Dastra, OneDrive of Google Drive</p></figcaption></figure>
 
-Het is heel eenvoudig om je cloud bestandsbeheerder te configureren:
-
-* ga naar de [bestandsbeheerder](https://app.dastra.eu/workspace/0/referentials/folders)
-* Klik op de **selector rechtsboven de bestanden** :&#x20;
-
-![image.png](https://static.dastra.eu/richtextbackoffice/511cd52b-858d-482b-805f-e0ed97f018a7/image.png)
-
-* Klik op **Bewaar cloudopslag**.
-* Kies uw provider (momenteel Google Drive of OneDrive)
-
-![](<../../.gitbook/assets/image (257) (1).png>)
-
-* Klik op de "Toevoegen" knop, je wordt doorgestuurd naar de inlogpagina van de provider, die je zal vragen om de benodigde rechten om de verbinding met Dastra op te zetten.
-
-### Hoe u bestanden uit uw cloud aan Dastra kunt koppelen
-
-* Bewerk een entiteit**: taak, proces, actor...&#x20;
-* Selecteer de gegevensbron** linksboven in het uploadvak voor bestanden.
-
-![](<../../.gitbook/assets/image (254) (1).png>)
-
-* Upload bestanden direct naar je Drive (Wijzig ze, verplaats ze)
-* Klik op **selecteer in manager**. en kies het bestand om bij te voegen
-
-![](<../../.gitbook/assets/image (255).png>)
-
-
-
-### Beperkingen
-
-**Google Drive**: houd er rekening mee dat alleen bestanden gemaakt in je Dastra ruimte kunnen worden toegevoegd of gewijzigd in je Google Drive. Dastra heeft geen toegangsrechten tot bestanden die door u zijn aangemaakt in de Drive. Dit is een beperking van deze connector. U kunt bestanden die zijn gemaakt in Dastra zonder problemen delen met andere medewerkers.
-
-**One Drive:** het systeem is alleen getest op de persoonlijke versie van OneDrive.  Als u problemen ondervindt met de bedrijfsversies, neem dan [contact op met support](https://www.dastra.eu/en/contact?type=support).
-
-Standaard maakt Dastra bestanden aan in de map "**ApplicationsDastraOneDrive**", die wordt beschouwd als de hoofdmap.
+## Type verbinding: OAuth met gebruikersgegevens
 
 {% hint style="warning" %}
-Waarschuwing! Het instellen van de OneDrive verbinding **geeft toegang tot alle bestanden in je persoonlijke schijf**. Je moet daarom heel voorzichtig zijn, omdat de connector beschikbaar zal zijn voor alle gebruikers met "Bestanden" leesrechten.
+Deze integratie maakt gebruik van **OAuth-authenticatie met de inloggegevens van een gebruikersaccount**. Het is geen applicatieverbinding via de Microsoft Graph API of de Google API.
 
-We raden je aan om een serviceaccount te gebruiken dat geen persoonlijke bestanden kan bevatten met een map die je kunt delen met andere gebruikers.
+In de praktijk betekent dit:
+
+* De verbinding wordt **namens de gebruiker** tot stand gebracht die de integratie configureert
+* De toegang tot bestanden hangt af van de **rechten van dat account**
+* Als dit account wordt gedeactiveerd of de tokens worden ingetrokken, werkt de integratie niet meer totdat er opnieuw verbinding wordt gemaakt
+* Het wordt aanbevolen een **speciaal serviceaccount** (niet persoonlijk) te gebruiken voor het configureren van deze integratie
 {% endhint %}
+
+## De integratie instellen
+
+Ga naar **Werkruimte-instellingen > Integraties** en klik op **OneDrive** of **Google Drive**.
+
+<figure><img src="../../.gitbook/assets/settings-integrations-onedrive-page.png" alt="OneDrive-integratiepagina in de Dastra-instellingen met de knop Integratie toevoegen"><figcaption><p>Klik op "Integratie toevoegen" om de verbinding te starten</p></figcaption></figure>
+
+Klik op **Integratie toevoegen**. U wordt doorgestuurd naar de inlogpagina van de provider, waar u toegang tot uw opslag moet autoriseren.
+
+### Kies de basismap (alleen OneDrive)
+
+Na authenticatie vraagt Dastra u om de schijf te kiezen die als basis wordt gebruikt:
+
+<figure><img src="../../.gitbook/assets/settings-integrations-onedrive-drive-selector.png" alt="OneDrive-schijfkiezer met de opties Root site en persoonlijke schijf"><figcaption><p>Kies tussen de SharePoint-site of uw persoonlijke schijf</p></figcaption></figure>
+
+| Optie | Beschrijving | Aanbeveling |
+|---|---|---|
+| **Root site / Dastra** | SharePoint-site van de organisatie | ✅ Aanbevolen voor zakelijk gebruik — gedeelde ruimte, niet gekoppeld aan een persoonlijk account |
+| **Your personal drive** | Persoonlijke OneDrive van het verbonden account | ⚠️ Vermijden in productie — geeft toegang tot alle persoonlijke bestanden |
+
+{% hint style="info" %}
+Als u de persoonlijke schijf gebruikt, wordt het sterk aanbevolen een speciaal serviceaccount zonder persoonlijke bestanden te gebruiken. U kunt ook een [speciale SharePoint-site](https://learn.microsoft.com/nl-nl/sharepoint/create-site-collection) aanmaken om Dastra-bestanden te isoleren.
+{% endhint %}
+
+Dastra maakt automatisch een map **Applications\DastraOneDrive** aan op de gekozen schijf en gebruikt deze als basis voor alle bestanden.
+
+## Cloudbestanden koppelen aan een Dastra-entiteit
+
+Vanuit elke entiteit (verwerking, taak, actor…) kunt u bestanden uit uw cloud koppelen:
+
+1. Open het bestandspaneel van de entiteit
+2. Selecteer de **gegevensbron** linksboven in het paneel
+
+![](<../../.gitbook/assets/settings-files-manager-header.png>)
+
+3. Blader door uw schijf via de bestandsbeheerder
+4. Klik op **Selecteer in beheerder** om het bestand te koppelen
+
+![](<../../.gitbook/assets/settings-files-select-from-manager.png>)
+
+U kunt ook nieuwe bestanden rechtstreeks vanuit Dastra naar uw schijf uploaden.
+
+## Beperkingen
+
+### OneDrive
+
+* De verbinding gebruikt gebruikers-OAuth — niet de Microsoft Graph API. Als het account dat de integratie heeft ingesteld wordt gedeactiveerd, wordt de verbinding verbroken.
+* Dastra heeft alleen toegang tot de map **Applications\DastraOneDrive** op de gekozen schijf.
+* Geef voor bedrijfsomgevingen de voorkeur aan de SharePoint-site ("Root site / Dastra") boven een persoonlijke schijf.
+
+### Google Drive
+
+* Alleen bestanden die **vanuit Dastra zijn aangemaakt** kunnen worden toegevoegd of bewerkt in Google Drive. Dastra heeft geen toegangsrechten tot bestanden die rechtstreeks in Drive zijn aangemaakt — dit is een beperking van de OAuth-connector.
+* Bestanden die in Dastra zijn aangemaakt kunnen zonder beperkingen worden gedeeld met andere medewerkers.
